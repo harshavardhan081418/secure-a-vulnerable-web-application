@@ -1,3 +1,4 @@
+
 # Web Application Security Testing & Vulnerability Mitigation Lab
 
 > **EDUCATIONAL USE ONLY.** This project intentionally contains exploitable
@@ -113,3 +114,6 @@ and ready-to-paste payloads.
 
 MIT — for educational purposes only. The authors accept no liability for
 misuse.
+
+# secure-a-vulnerable-web-application
+>>>>>>> 0941b42db66d05b7ed60ffe254e18950668a68ac
